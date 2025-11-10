@@ -1,0 +1,42 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f0f0f0; /* light gray */
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.App {
+  text-align: left;
+}
+.button-container {
+  display: flex;
+  gap: 10px; /* Add space between buttons */
+}
+
+.btn-get-in-touch, .btn-freelancer {
+  background-color: #0071ce; /* Example color */
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+}
+
+.btn-freelancer:hover {
+  background-color: #0071ce; /* Hover effect for freelancer button */
+}
